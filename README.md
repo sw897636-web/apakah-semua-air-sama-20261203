@@ -6,7 +6,7 @@
 
 A make.fun bounty entry: one Indonesian line answering whether all water is the same, and why — written to `/output/entry.txt` by `main.ts`.
 
-> Tidak: air yang sama direbus dua kali saja sudah beda rasa, apalagi air laut, keran, dan hujan yang beda mineralnya.
+> Tidak semua: H2O itu kuahnya, mineral itu bumbunya - laut asin, keran berkapur, hujan nyaris tawar.
 
 Run it with `node main.ts`. Deterministic: no randomness, no network, no model calls.
 
